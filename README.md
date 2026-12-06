@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1932-merge-bsts-to-create-single-bst](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2498-frog-jump-ii](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2498-frog-jump-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3483-unique-3-digit-even-numbers) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Greedy
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0948-bag-of-tokens) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2498-frog-jump-ii](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2498-frog-jump-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0704-binary-search) |
+| [2498-frog-jump-ii](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2498-frog-jump-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
