@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0205-isomorphic-strings) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0173-binary-search-tree-iterator) |
 | [0303-range-sum-query-immutable](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0303-range-sum-query-immutable) |
 ## Linked List
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0237-delete-node-in-a-linked-list) |
@@ -503,4 +506,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0062-unique-paths) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
