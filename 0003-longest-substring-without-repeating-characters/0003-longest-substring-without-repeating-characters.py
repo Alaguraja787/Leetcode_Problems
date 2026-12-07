@@ -2,15 +2,17 @@ class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         if (s==""):
             return 0
-        dp = [0]*len(s)
-        dic = {}
+        count = 0
         start = 0
-        for i, ch in enumerate(s):
+        dic = {}
+        for i,ch in enumerate(s):
             if (ch in dic and dic[ch]>=start):
                 start = dic[ch]+1
             dic[ch] = i
-            dp[i] = i-start+1
-        return max(dp)
+            count = max(count, i-start+1)
+        return count
+
+
         
 
 
