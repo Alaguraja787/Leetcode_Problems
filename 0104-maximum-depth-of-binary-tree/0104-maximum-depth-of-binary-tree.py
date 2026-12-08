@@ -4,17 +4,11 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-from collections import deque
 class Solution:
     def maxDepth(self, root: TreeNode | None) -> int:
         if root == None:
             return 0
 
-        return 1 + max(self.maxDepth(root.left), self.maxDepth(root.right))
-        
-        
-            
-
-        
+        return 1+ max(self.maxDepth(root.left) , self.maxDepth(root.right))
 
         
