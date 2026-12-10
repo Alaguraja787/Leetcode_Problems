@@ -1,9 +1,13 @@
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        freq = {}
+        dic = {}
+        res = []
         for i in nums:
-            freq[i] = freq.get(i,0)+1
-        reversed_freq = dict(sorted(freq.items(), key=lambda item:item[1], reverse =True))
-        ans = list(reversed_freq.keys())[:k]
-        return ans
+            dic[i] = dic.get(i,0)+1
+
+        dic = dict(sorted(dic.items(), key=lambda x:x[1], reverse=True))
+        for i in range(k):
+            res.append(list(dic.keys())[i])
+        return res
+
         
