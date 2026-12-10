@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0263-ugly-number) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0383-ransom-note) |
