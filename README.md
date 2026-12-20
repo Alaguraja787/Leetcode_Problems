@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0948-bag-of-tokens) |
+| [1328-break-a-palindrome](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1328-break-a-palindrome) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2498-frog-jump-ii](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2498-frog-jump-ii) |
 ## Sorting
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0929-unique-email-addresses) |
 | [1021-remove-outermost-parentheses](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1143-longest-common-subsequence) |
+| [1328-break-a-palindrome](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1328-break-a-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3913-sort-vowels-by-frequency](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3913-sort-vowels-by-frequency) |
