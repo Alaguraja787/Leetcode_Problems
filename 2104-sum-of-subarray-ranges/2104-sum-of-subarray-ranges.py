@@ -4,13 +4,12 @@ class Solution:
         n = len(nums)
 
         for i in range(n):
-            maxi = nums[i]
             mini = nums[i]
+            maxi = nums[i]
 
-            for j in range(i, n):
+            for j in range(i+1,n):
                 maxi = max(maxi, nums[j])
                 mini = min(mini, nums[j])
 
-                total += maxi - mini
-
+                total += maxi-mini
         return total
