@@ -5,6 +5,7 @@
 #         self.next = next
 class Solution:
     def numComponents(self, head: ListNode | None, nums: list[int]) -> int:
+        nums = set(nums)
         count = 0
         curr = head
         while curr:
