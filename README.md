@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0051-n-queens) |
+| [0064-minimum-path-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0088-merge-sorted-array) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0064-minimum-path-sum) |
 | [0566-reshape-the-matrix](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0566-reshape-the-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1672-richest-customer-wealth) |
 ## Simulation
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0064-minimum-path-sum) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0300-longest-increasing-subsequence) |
