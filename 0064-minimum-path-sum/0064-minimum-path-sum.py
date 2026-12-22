@@ -20,7 +20,6 @@ class Solution:
                     left = dp[i][j-1]
                 
                 dp[i][j] = grid[i][j] + min(left, top)
-        print(dp)
         return dp[-1][-1]
 
 
