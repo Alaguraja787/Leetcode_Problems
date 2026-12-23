@@ -1,31 +1,33 @@
 class Solution:
     def findBall(self, grid: list[list[int]]) -> list[int]:
-
+        ans = []
         m = len(grid)
         n = len(grid[0])
 
-        res = []
+        for i in range(n):
+            col = i
+            stuck = False
+            for j in range(m):
 
-        for ball in range(n):
+                if grid[j][col] == 1:
+                    if col+1>=n or grid[j][col+1] == -1:
+                        stuck = True
+                        break
+                    col +=1
+                    
+    
 
-            col = ball
+                else:
+                    if col-1<0 or grid[j][col-1]== 1:
+                        stuck = True
+                        break
+                    col -=1
+            if stuck:
+                ans.append(-1)
+            else:
+                ans.append(col)
+        return ans
 
-            for row in range(m):
 
-                next_col = col + grid[row][col]
 
-                # Boundary check
-                if next_col < 0 or next_col >= n:
-                    col = -1
-                    break
-
-                # V shape check
-                if grid[row][col] != grid[row][next_col]:
-                    col = -1
-                    break
-
-                col = next_col
-
-            res.append(col)
-
-        return res
+        
