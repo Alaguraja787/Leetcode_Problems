@@ -6,20 +6,17 @@ class Solution:
         dp =  [[0 for _ in range(n)] for _ in range(m)]
 
         dp[0][0] = grid[0][0]
+        for j in range(1,n):
+            dp[0][j] = grid[0][j] + dp[0][j-1]
 
-        for i in range(m):
-            for j in range(n):
-                if i==0 and j==0:
-                    continue
-                
-                left = float('inf')
-                top = float('inf')
-                if i>0:
-                    top = dp[i-1][j]
-                if j>0:
-                    left = dp[i][j-1]
-                
-                dp[i][j] = grid[i][j] + min(left, top)
+        for i in range(1,m):
+            dp[i][0] = grid[i][0] + dp[i-1][0]
+
+        for i in range(1,m):
+            for j in range(1,n):
+                left = dp[i][j-1]
+                top = dp[i-1][j]
+                dp[i][j] = grid[i][j] + min(left,top)
         return dp[-1][-1]
 
 
