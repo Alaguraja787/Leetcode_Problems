@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1328-break-a-palindrome](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1328-break-a-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2262-total-appeal-of-a-string](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3913-sort-vowels-by-frequency](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3913-sort-vowels-by-frequency) |
 ## Matrix
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1512-number-of-good-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2262-total-appeal-of-a-string](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1143-longest-common-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2262-total-appeal-of-a-string](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/2262-total-appeal-of-a-string) |
 ## Binary Search
 |  |
 | ------- |
