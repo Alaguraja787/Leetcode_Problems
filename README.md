@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1512-number-of-good-pairs) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1672-richest-customer-wealth](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1672-richest-customer-wealth) |
+| [1706-where-will-the-ball-fall](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1706-where-will-the-ball-fall) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1920-build-array-from-permutation) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -174,11 +175,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0064-minimum-path-sum) |
 | [0566-reshape-the-matrix](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0566-reshape-the-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1672-richest-customer-wealth) |
+| [1706-where-will-the-ball-fall](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1706-where-will-the-ball-fall) |
 ## Simulation
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0682-baseball-game) |
+| [1706-where-will-the-ball-fall](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1706-where-will-the-ball-fall) |
 | [1920-build-array-from-permutation](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1920-build-array-from-permutation) |
 ## Hash Table
 |  |
