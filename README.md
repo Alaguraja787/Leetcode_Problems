@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0507-perfect-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0989-add-to-array-form-of-integer) |
 | [1512-number-of-good-pairs](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/1512-number-of-good-pairs) |
@@ -594,4 +595,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Alaguraja787/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
